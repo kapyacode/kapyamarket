@@ -10,14 +10,11 @@ cover:
   hiddenInSingle: true
 ---
 
-<p><em>Affiliate Disclosure: This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. Read my full <a href="https://www.kapyamarket.co.za/p/affiliate-disclosure/">Affiliate Disclosure</a> for more info.</em></p>
 
-<p>A domain name is your website’s address, like kapyamarket.co.za. Before you build anything, you need one that is easy to type, easy to remember, and yours for as long as you want it.</p>
+
+<p>A domain name is your website's address, like kapyamarket.co.za. Before you build anything, you need one that is easy to type, easy to remember, and yours for as long as you want it.</p>
 
 <p>This guide shows how to register a .co.za domain with HostAfrica, what it costs in rands, and what happens at renewal time, which is where many beginners get caught out.</p>
-<div style="margin: 28px 0px; text-align: center;">
-  <a href="https://hostafrica.co.za/domains/?aff=3166" rel="nofollow sponsored noopener" style="background: rgb(28, 138, 135); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Search for your domain</a>
-</div>
 <figure style="margin: 24px 0px; text-align: center;">
   <img alt="How to register a .co.za domain in South Africa from R49 a year" src="/images/blog/bc29d5ae181a.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
   <figcaption style="color: #607080; font-size: 90%;">A .co.za domain registers from R49 and renews at R109 a year.</figcaption>
@@ -59,10 +56,6 @@ cover:
   <li><strong>Pick the best extension.</strong> If the .co.za is taken, compare .africa, .com, and the other options.</li>
   <li><strong>Complete your registration.</strong> Add your details and any extras, then pay.</li>
 </ol>
-<div style="margin: 28px 0px; text-align: center;">
-  <a href="https://hostafrica.co.za/domains/?aff=3166" rel="nofollow sponsored noopener" style="background: rgb(28, 138, 135); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Check if your domain is available</a>
-</div>
-
 <h2>How to choose a good domain name</h2>
 <ul>
   <li>Keep it short and easy to spell. If you have to spell it out over the phone, it is too complicated.</li>
@@ -95,11 +88,20 @@ cover:
 <p>No. You can register a domain alone, then add hosting or a website builder later.</p>
 
 <h3>Is a .co.za domain free with hosting?</h3>
-<p>Yes, HostAfrica’s hosting plans include a free .co.za domain for the first year. After that it renews at the normal price.</p>
+<p>Yes, HostAfrica's hosting plans include a free .co.za domain for the first year. After that it renews at the normal price.</p>
 
 <h2>Final verdict</h2>
 <p>For a South African audience, a .co.za domain at R49 in year one is hard to beat on price. Just remember it costs R109 a year after that, and switch on auto-renewal.</p>
-<div style="margin: 28px 0px; text-align: center;">
-  <a href="https://hostafrica.co.za/domains/?aff=3166" rel="nofollow sponsored noopener" style="background: rgb(28, 138, 135); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Register your domain with HostAfrica</a>
-</div>
 <p>Prices and features were checked in November 2026 and can change at any time, so confirm the details on HostAfrica before you order.</p>
+
+
+<div style="margin: 28px 0px; text-align: center;">
+  <a href="https://hostafrica.co.za/domains/?aff=3166" rel="nofollow sponsored noopener" style="background: rgb(28, 138, 135); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Search for your domain</a>
+</div>
+
+<div style="margin: 28px 0px; text-align: center;">
+  <a href="https://hostafrica.co.za/domains/?aff=3166" rel="nofollow sponsored noopener" style="background: rgb(28, 138, 135); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Search for your domain</a>
+</div>
+
+---
+*Affiliate Disclosure: This article may contain affiliate links. If you purchase through them, Kapya Market may earn a small commission at no extra cost to you.*

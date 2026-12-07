@@ -55,7 +55,7 @@ tags:
      ════════════════════════════════════════════════════════════════ -->
 
 <div class="disclosure">
-<em><strong>Affiliate Disclosure:</strong> This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. <a href="https://www.kapyamarket.co.za/p/affiliate-disclosure/">Read my full Affiliate Disclosure</a> for more info.</em>
+<em><strong>Affiliate Disclosure:</strong> This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. <a href="https://www.kapyamarket.co.za/p/disclaimer/">Read my full Affiliate Disclosure</a> for more info.</em>
 </div>
 
 <hr>
@@ -219,7 +219,7 @@ tags:
 </tbody>
 </table>
 
-<p>Want the full breakdown? Read: <a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></p>
+<p>Want the full breakdown? Read: <a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></p>
 
 <hr>
 
@@ -362,11 +362,10 @@ tags:
 
 <h2>Related Posts on Kapya Market</h2>
 <ul>
-<li><a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></li>
+<li><a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></li>
 <li><a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money in 2026</a></li>
 <li><a href="https://www.kapyamarket.co.za/2026/05/choose-first-affiliate-marketing-niche/">How to Choose Your First Affiliate Niche 2026</a></li>
-<li><a href="https://www.kapyamarket.co.za/2026/05/best-ai-tools-make-money-online-usa-2026/">7 Best AI Tools to Make Money Online 2026</a></li>
-<li><a href="https://www.kapyamarket.co.za/2026/05/how-to-make-money-online-2026/">How to Make Money Online in 2026: 7 Real Methods</a></li>
+<li><a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Make Money Online in 2026: 7 Real Methods</a></li>
 </ul>
 
 <hr>

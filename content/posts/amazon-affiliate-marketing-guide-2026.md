@@ -173,4 +173,3 @@ tags:
 
 <hr />
 <p><em>Disclosure: Kapya Market participates in localized referral tracking platforms including the HostAfrica Affiliate network, Amazon Associates database, and GreenGeeks partner loops. We earn commissions on purchases executed via these tracks at zero additional expense to your setup metrics.</em></p>
-

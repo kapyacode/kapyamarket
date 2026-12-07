@@ -15,7 +15,7 @@ unsafe = true
 
 [params]
   description = "Practical guides on affiliate marketing, blogging, web hosting and online business for beginners in South Africa."
-  author = "Kapya Market"
+  author = "Joseph Kapya"
   images = ["/images/og-default.png"]
 defaultTheme = "light"
 ShowReadingTime = true

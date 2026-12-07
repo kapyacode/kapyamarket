@@ -19,7 +19,6 @@ cover:
 
 <h1>5 Digital Marketing Mistakes SA Beginners Make</h1>
 
-<p><em><strong>Affiliate Disclosure:</strong> This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. <a href="https://www.kapyamarket.co.za/p/affiliate-disclosure/">Read my full Affiliate Disclosure</a> for more info.</em></p>
 
 <hr/>
 
@@ -44,7 +43,7 @@ cover:
 <li><strong>Good:</strong> "I help SA moms start affiliate blogs for R0."</li>
 </ul>
 
-<p>My site targets beginners in SA who want to do <a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">affiliate marketing</a>. Specific = cheaper ads, higher conversions.</p>
+<p>My site targets beginners in SA who want to do <a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">affiliate marketing</a>. Specific = cheaper ads, higher conversions.</p>
 
 <hr/>
 
@@ -70,7 +69,7 @@ cover:
 <img src="/images/blog/919ec25f2e7b.png" alt="HostAfrica WordPress hosting from R49 per month South Africa co.za domain" style="max-width:100%;height:auto;"/>
 </a>
 
-<p><a href="https://my.hostafrica.com/aff.php?aff=3166"><strong>Get HostAfrica from R49/month →</strong></a></p>
+<p><a href="https://my.hostafrica.com/aff.php?aff=3166"><strong>Get HostAfrica from R49/month â†’</strong></a></p>
 <p><em>I earn a commission if you buy. I only recommend tools I personally use.</em></p>
 
 <hr/>
@@ -149,12 +148,14 @@ cover:
 <h2>Related Posts on Kapya Market</h2>
 
 <ul>
-<li><a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></li>
+<li><a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">What Is Affiliate Marketing? Beginner Guide 2026</a></li>
 <li><a href="https://www.kapyamarket.co.za/2026/05/amazon-affiliate-marketing-guide-2026/">Amazon Affiliate Marketing for Beginners 2026</a></li>
 <li><a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">Best Web Hosting South Africa 2026: HostAfrica</a></li>
-<li><a href="https://www.kapyamarket.co.za/2026/05/logitech-c920-webcam-review/">Logitech C920 Review: Best Webcam for Bloggers?</a></li>
 <li><a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money in 2026</a></li>
 </ul>
 
 <hr/>
 <p><em>Disclosure: Kapya Market participates in the Amazon Associates Program, the HostAfrica Affiliate Program, and the GreenGeeks Affiliate Program. As an affiliate, I earn commissions from qualifying purchases at no extra cost to you. I only recommend tools I personally use and have tested.</em></p>
+
+---
+*Affiliate Disclosure: This article may contain affiliate links. If you purchase through them, Kapya Market may earn a small commission at no extra cost to you.*

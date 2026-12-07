@@ -13,7 +13,6 @@ tags:
   - "Blogger Tutorial"
 ---
 
-<p><em><strong>Affiliate Disclosure:</strong> This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. <a href="https://www.kapyamarket.co.za/p/affiliate-disclosure/">Read my full Affiliate Disclosure</a> for more info.</em></p>
 
 <hr />
 
@@ -35,7 +34,7 @@ tags:
 
 <p>I picked "web hosting + blogging tools" because 1 sale = $65–$150. Compare that to Amazon's $3 webcam commission.</p>
 
-<p><strong>Do this now:</strong> Read my full guide → <a href="https://www.kapyamarket.co.za/2026/05/choose-first-affiliate-marketing-niche/">How to Choose an Affiliate Niche in 2026</a></p>
+<p><strong>Do this now:</strong> Read my full guide â†’ <a href="https://www.kapyamarket.co.za/2026/05/choose-first-affiliate-marketing-niche/">How to Choose an Affiliate Niche in 2026</a></p>
 
 <hr />
 
@@ -65,9 +64,9 @@ tags:
   </tbody>
 </table>
 
-<p><strong>Don't know which?</strong> See my comparison → <a href="https://www.kapyamarket.co.za/2026/05/greengeeks-vs-hostinger-2026/">GreenGeeks vs Hostinger 2026</a> or <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">Best Web Hosting South Africa</a></p>
+<p><strong>Don't know which?</strong> See my comparison â†’ <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">GreenGeeks vs Hostinger 2026</a> or <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">Best Web Hosting South Africa</a></p>
 
-<p><strong>Setup:</strong> Buy hosting → 1-click install WordPress → Pick free Astra theme. Done. If you're on Blogger, migrate now. AdSense approval is much harder on Blogspot subdomains.</p>
+<p><strong>Setup:</strong> Buy hosting â†’ 1-click install WordPress â†’ Pick free Astra theme. Done. If you're on Blogger, migrate now. AdSense approval is much harder on Blogspot subdomains.</p>
 
 <hr />
 
@@ -77,14 +76,14 @@ tags:
 
 <p><strong>My first 5 posts that got me traffic:</strong></p>
 <ol>
-  <li>"Best X for Y" → <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">Best Web Hosting South Africa</a></li>
-  <li>"X vs Y" → <a href="https://www.kapyamarket.co.za/2026/05/greengeeks-vs-hostinger-2026/">GreenGeeks vs Hostinger</a></li>
-  <li>"How to X" → <a href="https://www.kapyamarket.co.za/2026/05/choose-first-affiliate-marketing-niche/">How to Choose a Niche</a></li>
-  <li>"Review" → <a href="https://www.kapyamarket.co.za/2026/05/greengeeks-review-2026/">GreenGeeks Review</a></li>
-  <li>"Tutorial" → <a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">How to Start Affiliate Marketing</a></li>
+  <li>"Best X for Y" â†’ <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">Best Web Hosting South Africa</a></li>
+  <li>"X vs Y" â†’ <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">GreenGeeks vs Hostinger</a></li>
+  <li>"How to X" â†’ <a href="https://www.kapyamarket.co.za/2026/05/choose-first-affiliate-marketing-niche/">How to Choose a Niche</a></li>
+  <li>"Review" â†’ <a href="https://www.kapyamarket.co.za/2026/05/best-hosting-south-africa/">GreenGeeks Review</a></li>
+  <li>"Tutorial" â†’ <a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">How to Start Affiliate Marketing</a></li>
 </ol>
 
-<p><strong>Template for every post:</strong> Problem → Agitate → Solution → Proof → CTA. See how I wrote <a href="https://www.kapyamarket.co.za/2026/05/5-common-mistakes-digital-marketers-south-africa/">affiliate reviews that convert</a>.</p>
+<p><strong>Template for every post:</strong> Problem â†’ Agitate â†’ Solution â†’ Proof â†’ CTA. See how I wrote <a href="https://www.kapyamarket.co.za/2026/05/5-common-mistakes-digital-marketers-south-africa/">affiliate reviews that convert</a>.</p>
 
 <hr />
 
@@ -93,8 +92,8 @@ tags:
 <p>If Google can't find you, you get 0 traffic. Do this after each post:</p>
 
 <ol>
-  <li><strong>Google Search Console:</strong> Add your site → Verify → Submit your sitemap.</li>
-  <li><strong>URL Inspection:</strong> Paste your new post URL → Click "Request Indexing." This cuts the 14-day wait to 24–72 hours.</li>
+  <li><strong>Google Search Console:</strong> Add your site â†’ Verify â†’ Submit your sitemap.</li>
+  <li><strong>URL Inspection:</strong> Paste your new post URL â†’ Click "Request Indexing." This cuts the 14-day wait to 24–72 hours.</li>
   <li><strong>Internal linking:</strong> Every new post must link to 2 old posts. Every old post must link back to the new one. Google follows links to discover content.</li>
 </ol>
 
@@ -129,7 +128,7 @@ tags:
   <li>Privacy Policy + Contact page</li>
 </ol>
 
-<p><strong>Apply:</strong> adsense.google.com → Add site → Paste code in WordPress → Wait 3–14 days. Put ads AFTER you have 1,000 monthly visitors, or you'll earn almost nothing.</p>
+<p><strong>Apply:</strong> adsense.google.com â†’ Add site â†’ Paste code in WordPress â†’ Wait 3–14 days. Put ads AFTER you have 1,000 monthly visitors, or you'll earn almost nothing.</p>
 
 <h3>Income Stream 2: Affiliate Marketing — $65–$150 per sale</h3>
 
@@ -139,7 +138,7 @@ tags:
 <ol>
   <li><a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" target="_blank">GreenGeeks</a> — $65/sale, 30-day cookie, best for global audiences</li>
   <li><a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow" target="_blank">HostAfrica</a>—ZAR commissions, best for South African audiences</li>
-  <li><a href="https://affiliate-program.amazon.com/" rel="nofollow" target="_blank">Amazon Associates</a> — 1–10%, great for gear reviews. Full guide → <a href="https://www.kapyamarket.co.za/2026/05/amazon-affiliate-marketing-guide-2026/">Amazon Affiliate Marketing 2026</a></li>
+  <li><a href="https://affiliate-program.amazon.com/" rel="nofollow" target="_blank">Amazon Associates</a> — 1–10%, great for gear reviews. Full guide â†’ <a href="https://www.kapyamarket.co.za/2026/05/amazon-affiliate-marketing-guide-2026/">Amazon Affiliate Marketing 2026</a></li>
 </ol>
 
 <p><strong>Rule:</strong> Only promote what you use. Readers and Google can both tell if you're fake.</p>
@@ -188,7 +187,7 @@ tags:
 </ul>
 
 <p style="text-align: center;">
-  <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" style="background-color: #2e7d32; border-radius: 4px; color: white; display: inline-block; font-weight: bold; padding: 12px 24px; text-decoration: none;" target="_blank">Start Your Blog with GreenGeeks 75% Off →</a>
+  <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" style="background-color: #2e7d32; border-radius: 4px; color: white; display: inline-block; font-weight: bold; padding: 12px 24px; text-decoration: none;" target="_blank">Start Your Blog with GreenGeeks 75% Off â†’</a>
 </p>
 <p style="text-align: center;"><em>30-day money-back guarantee. I earn a commission if you buy.</em></p>
 
@@ -200,7 +199,10 @@ tags:
 
 <p>Start today. In 90 days you'll thank yourself.</p>
 
-<p><strong>Next step:</strong> Already have a blog? Learn <a href="https://www.kapyamarket.co.za/2026/05/what-is-affiliate-marketing-complete-guide/">how to write affiliate reviews that rank</a>.</p>
+<p><strong>Next step:</strong> Already have a blog? Learn <a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">how to write affiliate reviews that rank</a>.</p>
 
 <hr />
 <p><em>Disclosure: Kapya Market participates in the Amazon Associates Program, the HostAfrica Affiliate Program, and the GreenGeeks Affiliate Program. As an affiliate, I earn commissions from qualifying purchases at no extra cost to you. I only recommend tools I personally use and have tested.</em></p>
+
+---
+*Affiliate Disclosure: This article may contain affiliate links. If you purchase through them, Kapya Market may earn a small commission at no extra cost to you.*

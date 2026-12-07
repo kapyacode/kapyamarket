@@ -23,7 +23,6 @@ It is not a guaranteed way to make money. It takes time to learn, create useful 
 
 ![Affiliate marketing in South Africa: a beginner guide](/images/affiliate-marketing-south-africa.png)
 
-*Some links on this page may be affiliate links. If you use one and complete a qualifying purchase, Kapya Market may earn a commission at no extra cost to you. See our [Affiliate Disclosure](/p/affiliate-disclosure/).*
 
 ## How affiliate marketing works
 
@@ -205,8 +204,11 @@ Affiliate marketing can be a useful way to learn digital marketing and build an 
 Your first goal should not be to earn a commission. Your first goal should be to publish one useful article that helps one specific reader. Have a question? Use the [contact page](/p/contact-us/).
 ## Related guides
 
-- [How to Start Affiliate Marketing (Beginner Guide)](/2026/05/what-is-affiliate-marketing-complete-guide/)
+- [How to Start Affiliate Marketing (Beginner Guide)](/2026/11/affiliate-marketing-south-africa-beginners-guide/)
 - [How to Start a Blog and Make Money in 2026](/2026/05/how-to-start-blog-make-money-2026/)
 - [How to Choose Your First Affiliate Niche 2026](/2026/05/choose-first-affiliate-marketing-niche/)
 - [Best Web Hosting South Africa - Complete Guide 2026](/2026/05/best-hosting-south-africa/)
 - [How to Set Up Google Analytics and Search Console on a New Blog](/2026/11/google-analytics-search-console-new-blog/)
+
+---
+*Affiliate Disclosure: This article may contain affiliate links. If you purchase through them, Kapya Market may earn a small commission at no extra cost to you.*
