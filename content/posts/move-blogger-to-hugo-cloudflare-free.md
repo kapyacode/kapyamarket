@@ -1,4 +1,4 @@
----
+﻿---
 title: "How to Move From Blogger to Hugo and Cloudflare (Free Hosting Guide)"
 date: 2026-11-15T12:00:00+02:00
 draft: false
@@ -11,9 +11,10 @@ tags:
   - "Cloudflare"
   - "Website Guides"
 cover:
-  image: "/images/move-blogger-hugo.png"
-  alt: "How to move from Blogger to Hugo and Cloudflare"
-  hiddenInSingle: true
+  image: "/images/hugo-github-cloudflare-blog.png"
+  alt: "Title card showing Hugo, GitHub and Cloudflare"
+  relative: false
+  hidden: false
 ---
 
 Blogger is a good place to start a blog, but at some point many bloggers want more control over design, speed and address structure. This guide shows how Kapya Market moved from Blogger to a free setup built on Hugo (a website generator), GitHub (which stores the files) and Cloudflare (which hosts the site), while keeping the same domain and the same post addresses.
