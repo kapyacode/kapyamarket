@@ -6,6 +6,10 @@ lastmod: 2026-12-11
 draft: false
 description: "No fibre, no problem. Here are 7 realistic ways to work online in South Africa using only mobile data, with data tips, payment methods and honest earning expectations."
 tags: ["work online", "mobile data", "South Africa", "freelancing"]
+cover:
+  image: "/images/work-online-mobile-data/cover.jpg"
+  alt: "Person working online on a phone using mobile data in South Africa"
+  relative: false
 ---
 
 Many South Africans don't have fibre or ADSL at home. They have a phone, a prepaid data bundle and a need for extra income. The good news is that you can work online on mobile data in South Africa. The honest news is that it takes patience, and nobody gets rich overnight.
