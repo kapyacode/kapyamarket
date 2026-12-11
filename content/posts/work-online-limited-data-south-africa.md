@@ -12,7 +12,7 @@ Many South Africans don't have fibre or ADSL at home. They have a phone, a prepa
 
 This guide covers seven real options, how much data they use, how you get paid, and what to expect.
 
-![7 ways to work online on mobile data in South Africa](/images/work-online-mobile-data/7-options.jpg)
+7 ways to work online on mobile data in South Africa](/images/work-online-mobile-data/7-options.jpg)
 
 ## Before you start: set yourself up for mobile data work
 
