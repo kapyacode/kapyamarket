@@ -1,14 +1,11 @@
 ---
 title: "How to Work Online on Mobile Data in South Africa (7 Real Options)"
-date: 2026-12-11
+slug: "work-online-limited-data-south-africa"
+date: 2026-11-24
 lastmod: 2026-12-11
 draft: false
 description: "No fibre, no problem. Here are 7 realistic ways to work online in South Africa using only mobile data, with data tips, payment methods and honest earning expectations."
 tags: ["work online", "mobile data", "South Africa", "freelancing"]
-cover:
-  image: "/images/work-online-mobile-data/cover.jpg"
-  alt: "Person working online on a phone using mobile data in South Africa"
-  relative: false
 ---
 
 Many South Africans don't have fibre or ADSL at home. They have a phone, a prepaid data bundle and a need for extra income. The good news is that you can work online on mobile data in South Africa. The honest news is that it takes patience, and nobody gets rich overnight.
@@ -26,8 +23,6 @@ This guide covers seven real options, how much data they use, how you get paid, 
 **3. Use a laptop if possible, but a phone can work.** Many of the options below can be done from a phone, though a basic laptop makes typing and design work easier. You can share your phone's hotspot with the laptop.
 
 **4. Set up a way to get paid.** Most online clients pay through PayPal, Payoneer or direct bank transfer. Fees and rules change, so check the current terms for your bank (FNB, Capitec, Standard Bank and others) before you sign up for a platform.
-
-![5 ways to save mobile data when working online](/images/work-online-mobile-data/data-saving-tips.jpg)
 
 ## Option 1: Freelance writing
 
@@ -93,8 +88,6 @@ Scams target people who need money, so be careful.
 - **Check the company.** Search its name with the word "scam" or "reviews", and look for a real website and contact details.
 - **Don't share your ID or banking PIN** before you've confirmed the client is real.
 - **Use the platform's payment system** when possible, so you're protected if something goes wrong.
-
-![Never pay to get an online job: how to spot scams](/images/work-online-mobile-data/avoid-scams.jpg)
 
 ## How much can you realistically earn?
 
