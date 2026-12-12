@@ -22,7 +22,7 @@ unsafe = true
 defaultTheme = "light"
 ShowReadingTime = true
 ShowShareButtons = false
-ShowBreadCrumbs = false
+ShowBreadCrumbs = true
 ShowPostNavLinks = true
 ShowToc = true
 
