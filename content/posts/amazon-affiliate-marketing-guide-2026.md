@@ -15,7 +15,7 @@ tags:
 cover:
   image: "/images/affiliate-marketing-south-africa.png"
   alt: "Amazon affiliate marketing in South Africa in 2026"
-    hiddenInSingle: false
+  hiddenInSingle: false
 ---
 
 <!-- EDIT BEFORE PUBLISHING (optional): add one honest sentence about your own status, for example whether your Associates application is approved or still waiting for its first sales. Do not claim earnings you have not made. -->
