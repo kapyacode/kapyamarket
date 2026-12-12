@@ -1,0 +1,25 @@
+{{- $u := urls.Parse .Destination -}}
+{{- $src := $u.String -}}
+{{- $img := false -}}
+{{- if not $u.IsAbs -}}
+  {{- $path := strings.TrimPrefix "/" (strings.TrimPrefix "./" $u.Path) }}
+  {{- $img = or (.PageInner.Resources.Get $path) (resources.Get $path) -}}
+{{- end -}}
+{{- if $img -}}
+  {{- if eq $img.MediaType.SubType "gif" -}}
+    <img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}"
+         alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}
+         loading="lazy" decoding="async">
+  {{- else -}}
+    {{- $sizes := slice 480 720 1080 -}}
+    <img src="{{ ($img.Resize "720x webp q80").RelPermalink }}"
+         srcset='{{- range $size := $sizes }}{{ if ge $img.Width $size }}{{ ($img.Resize (printf "%dx webp q80" $size)).RelPermalink }} {{ $size }}w,{{ end }}{{ end }}'
+         sizes="(max-width: 768px) 100vw, 720px"
+         width="{{ $img.Width }}" height="{{ $img.Height }}"
+         alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}
+         loading="lazy" decoding="async">
+  {{- end -}}
+{{- else -}}
+  <img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }}
+       loading="lazy" decoding="async">
+{{- end -}}

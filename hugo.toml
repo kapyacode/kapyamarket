@@ -2,6 +2,7 @@ locale = "en-ZA"
 baseURL = "https://www.kapyamarket.co.za/"
 title = "Kapya Market"
 theme = "PaperMod"
+disableKinds = ["taxonomy", "term"]
 
 [permalinks.page]
 posts = "/:year/:month/:slug/"
@@ -14,6 +15,7 @@ home = ["HTML", "RSS", "JSON"]
 unsafe = true
 
 [params]
+  mainSections = ["posts"]
   description = "Practical guides on affiliate marketing, blogging, web hosting and online business for beginners in South Africa."
   author = "Joseph Kapya"
   images = ["/images/og-default.png"]
@@ -81,4 +83,27 @@ url = "https://x.com/GiressK30401"
 
 [[params.socialIcons]]
 name = "pinterest"
-url = "https://www.pinterest.com/kapyaAffiliate/"
+url = "https://za.pinterest.com/kapyaAffiliate/"
+[params.schema]
+  publisherType = "Organization"
+  sameAs = [
+    "https://www.facebook.com/profile.php?id=61572544120007",
+    "https://www.youtube.com/@KAPYA-j9z",
+    "https://x.com/GiressK30401",
+    "https://za.pinterest.com/kapyaAffiliate/",
+    "https://gravatar.com/kapyagiress"
+  ]
+
+[params.cover]
+  responsiveImages = true
+
+[related]
+  threshold = 80
+  includeNewer = true
+  toLower = false
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "date"
+    weight = 10

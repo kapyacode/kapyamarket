@@ -16,7 +16,7 @@ cover:
 
 <p>HostAfrica's AI website builder works from a short description of your business. This guide covers what it costs, how it works, and the limits you should know about before you sign up.</p>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Build a website with AI in South Africa from R29.70 a month with HostAfrica" src="/images/blog/d9642a8a87dd.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Build a website with AI in South Africa from R29.70 a month with HostAfrica" src="/images/blog/d9642a8a87dd.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">R29.70 a month for the first three months, then R99.00.</figcaption>
 </figure>
 
@@ -25,7 +25,7 @@ cover:
 
 <h2>Price</h2>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="HostAfrica AI website builder price: R29.70 a month for three months, then R99 a month" src="/images/blog/833ac062e046.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="HostAfrica AI website builder price: R29.70 a month for three months, then R99 a month" src="/images/blog/833ac062e046.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Introductory price checked November 2026.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ cover:
 
 <h2>How it works</h2>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Four steps from idea to live website with the HostAfrica AI builder" src="/images/blog/23605a62a203.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Four steps from idea to live website with the HostAfrica AI builder" src="/images/blog/23605a62a203.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Describe, edit, connect a domain, publish.</figcaption>
 </figure>
 

@@ -19,11 +19,11 @@ cover:
 
 <hr />
 
-<h1>How to Choose Your First Affiliate Marketing Niche: A Step-by-Step Guide for 2026</h1>
+<h2>How to Choose Your First Affiliate Marketing Niche: A Step-by-Step Guide for 2026</h2>
 
 <p style="text-align: center;">
   <a href="/images/blog/9206477f7ce3.jpg" target="_blank">
-    <img alt="How to choose an affiliate niche 2026" height="214" src="/images/blog/173a8676887e.jpg" title="How to Choose an Affiliate Marketing Niche: 2026 Guide" width="320" />
+    <img alt="How to choose an affiliate niche 2026" height="214" src="/images/blog/173a8676887e.jpg" title="How to Choose an Affiliate Marketing Niche: 2026 Guide" width="320" loading="lazy" decoding="async" />
   </a>
 </p>
 
@@ -129,14 +129,14 @@ Slow wifi? Back pain from your chair? Baby not sleeping? Load shedding killing y
 
 <h2>Next Step: Build Your Site</h2>
 
-<p>Got your niche? Don't let slow hosting kill your affiliate clicks. I use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow" target="_blank">HostAfrica's SA servers</a> because they load under 1.2 seconds for local traffic — critical for keeping visitors long enough to click your links.</p>
+<p>Got your niche? Don't let slow hosting kill your affiliate clicks. I use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">HostAfrica's SA servers</a> because they load under 1.2 seconds for local traffic — critical for keeping visitors long enough to click your links.</p>
 
 <p style="text-align: center;">
-  <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow" style="background-color: #1565c0; border-radius: 4px; color: white; display: inline-block; font-weight: bold; padding: 12px 24px; text-decoration: none;" target="_blank">Start Your Site with HostAfrica â†’</a>
+  <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" style="background-color: #1565c0; border-radius: 4px; color: white; display: inline-block; font-weight: bold; padding: 12px 24px; text-decoration: none;" target="_blank">Start Your Site with HostAfrica â†’</a>
 </p>
 <p style="text-align: center;"><em>I earn a commission if you buy. I only recommend tools I personally use.</em></p>
 
-<p>For global audiences (USA, UK, and AU), I use <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" target="_blank">GreenGeeks</a> — $2.95/month, 300% green energy, and $65 per affiliate sale.</p>
+<p>For global audiences (USA, UK, and AU), I use <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks</a> — $2.95/month, 300% green energy, and $65 per affiliate sale.</p>
 
 <p>Already have your niche and hosting sorted? Read: <a href="https://www.kapyamarket.co.za/2026/11/affiliate-marketing-south-africa-beginners-guide/">How to Start Affiliate Marketing in 2026</a> — the full beginner guide.</p>
 

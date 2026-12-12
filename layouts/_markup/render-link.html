@@ -1,0 +1,12 @@
+{{- $url := .Destination -}}
+{{- $affiliate := or
+    (in $url "my.hostafrica.com/aff.php")
+    (in $url "greengeeks.com/track/")
+    (in $url "cloudways.com/en/?id=")
+    (in $url "amzn.to/")
+    (in $url "shopify.pxf.io/")
+-}}
+<a href="{{ $url | safeURL }}"
+   {{- with .Title }} title="{{ . }}"{{ end }}
+   {{- if $affiliate }} rel="sponsored nofollow noopener" target="_blank"
+   {{- else if strings.HasPrefix $url "http" }} rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>

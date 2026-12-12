@@ -3,7 +3,7 @@ title: "Digital Marketing 101: Beginner's Roadmap for 2026"
 date: 2026-05-28T06:14:17.652Z
 slug: "digital-marketing-101-beginners-roadmap-2026"
 url: "/2026/05/digital-marketing-101-beginners-roadmap-2026/"
-description: "Learn digital marketing from scratch in 2026. This beginner's roadmap covers SEO, content marketing, social media, email, and affiliate marketing — wi"
+description: "Learn digital marketing from scratch in 2026. This beginner roadmap covers SEO, content marketing, social media, email and affiliate marketing."
 tags:
   - "Digital Marketing"
   - "Affiliate Marketing 2026"
@@ -15,44 +15,11 @@ tags:
   - "Beginner Affiliate Marketing"
   - "South Africa"
   - "Passive Income"
+cover:
+  image: "/images/welcome-hero.png"
+  alt: "Digital marketing 101 beginner roadmap for 2026"
+  hiddenInSingle: true
 ---
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<title>Digital Marketing 101: Beginner's Roadmap for 2026 – Kapya Market</title>
-<style>
-  /* ── Preview styles only – do NOT paste into Blogger ── */
-  body {
-    font-family: Georgia, 'Times New Roman', serif;
-    max-width: 780px;
-    margin: 40px auto;
-    padding: 0 24px;
-    color: #1a1a1a;
-    line-height: 1.8;
-    font-size: 17px;
-    background: #fafafa;
-  }
-  h1 { font-size: 2rem; line-height: 1.25; margin-bottom: 8px; }
-  h2 { font-size: 1.45rem; margin-top: 2.5rem; border-bottom: 2px solid #e0e0e0; padding-bottom: 6px; }
-  h3 { font-size: 1.15rem; margin-top: 1.8rem; color: #1a1a1a; }
-  table { border-collapse: collapse; width: 100%; margin: 1.5rem 0; font-size: 0.92rem; }
-  th { background: #1a1a1a; color: #fff; padding: 10px 14px; text-align: left; }
-  td { padding: 9px 14px; border: 1px solid #ddd; }
-  tr:nth-child(even) td { background: #f5f5f5; }
-  blockquote { border-left: 4px solid #1a1a1a; margin: 1.5rem 0; padding: 10px 20px; background: #f0f0f0; font-style: italic; }
-  .disclosure { background: #fff8e1; border: 1px solid #ffe082; padding: 12px 16px; border-radius: 4px; font-size: 0.88rem; margin-bottom: 2rem; }
-  a { color: #0645ad; }
-  hr { border: none; border-top: 1px solid #e0e0e0; margin: 2.5rem 0; }
-  .tip { background: #e8f5e9; border-left: 4px solid #2e7d32; padding: 10px 16px; margin: 1rem 0; border-radius: 2px; }
-</style>
-</head>
-<body>
-
-<!-- ════════════════════════════════════════════════════════════════
-     PASTE EVERYTHING BELOW THIS LINE INTO BLOGGER'S HTML EDITOR
-     ════════════════════════════════════════════════════════════════ -->
 
 <div class="disclosure">
 <em><strong>Affiliate Disclosure:</strong> This post contains affiliate links. If you click and make a purchase, I may earn a commission at no extra cost to you. <a href="https://www.kapyamarket.co.za/p/disclaimer/">Read my full Affiliate Disclosure</a> for more info.</em>
@@ -60,7 +27,7 @@ tags:
 
 <hr>
 
-<h1>Digital Marketing 101: Beginner's Roadmap for 2026</h1>
+<h2>Digital Marketing 101: Beginner's Roadmap for 2026</h2>
 
 <p>When I first heard the phrase "digital marketing," I thought it was something reserved for big companies with big budgets and teams of experts in glass-walled offices.</p>
 
@@ -135,9 +102,9 @@ tags:
 
 <p><strong>How to start:</strong> Install RankMath (free) on WordPress. Write content that targets one specific keyword per post. Get your site on fast hosting.</p>
 
-<p>For South African sites, <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow">HostAfrica</a> hosts your site on Johannesburg servers — which makes your site load faster for SA visitors and improves your SEO rankings locally. Plans start at R49/month.</p>
+<p>For South African sites, <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">HostAfrica</a> hosts your site on Johannesburg servers — which makes your site load faster for SA visitors and improves your SEO rankings locally. Plans start at R49/month.</p>
 
-<p>For global audiences, I use <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow">GreenGeeks</a> — LiteSpeed servers in 6 global locations, starting at $2.95/month. Faster load times = better rankings everywhere.</p>
+<p>For global audiences, I use <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks</a> — LiteSpeed servers in 6 global locations, starting at $2.95/month. Faster load times = better rankings everywhere.</p>
 
 <hr>
 
@@ -211,8 +178,8 @@ tags:
 <tr><th>Program</th><th>Commission</th><th>Best For</th><th>Payment</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow"><strong>GreenGeeks</strong></a></td><td>$65 per sale</td><td>Global audiences, WordPress bloggers</td><td>USD (PayPal)</td></tr>
-<tr><td><a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow"><strong>HostAfrica</strong></a></td><td>ZAR recurring commissions</td><td>South African audiences</td><td>ZAR (EFT)</td></tr>
+<tr><td><a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank"><strong>GreenGeeks</strong></a></td><td>$65 per sale</td><td>Global audiences, WordPress bloggers</td><td>USD (PayPal)</td></tr>
+<tr><td><a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank"><strong>HostAfrica</strong></a></td><td>ZAR recurring commissions</td><td>South African audiences</td><td>ZAR (EFT)</td></tr>
 <tr><td><strong>Amazon Associates</strong></td><td>1%–10%</td><td>Any product niche</td><td>USD or local</td></tr>
 <tr><td><strong>Canva Pro</strong></td><td>Up to $36/referral</td><td>Design, blogging, social media niches</td><td>USD (PayPal)</td></tr>
 <tr><td><strong>MailerLite</strong></td><td>30% recurring</td><td>Email marketing, blogging niche</td><td>USD (PayPal)</td></tr>
@@ -244,7 +211,7 @@ tags:
 
 <p>You don't need a studio. You need a phone, good lighting, and something useful to say.</p>
 
-<p><strong>For better-quality desk recordings:</strong> I use the <a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow">Logitech C920 Webcam</a> — 1080p, autofocus, dual built-in microphones. Under R1,200 on Amazon. Worth every cent for the professional look it gives your videos.</p>
+<p><strong>For better-quality desk recordings:</strong> I use the <a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow noopener" target="_blank">Logitech C920 Webcam</a> — 1080p, autofocus, dual built-in microphones. Under R1,200 on Amazon. Worth every cent for the professional look it gives your videos.</p>
 
 <p><strong>Best video strategy for bloggers in 2026:</strong></p>
 <ol>
@@ -285,14 +252,14 @@ tags:
 <tr><th>Tool</th><th>Purpose</th><th>Cost</th><th>Link</th></tr>
 </thead>
 <tbody>
-<tr><td><strong>HostAfrica</strong></td><td>SA web hosting (fastest for local visitors)</td><td>From R49/mo</td><td><a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow">Visit HostAfrica</a></td></tr>
-<tr><td><strong>GreenGeeks</strong></td><td>Global hosting (6 locations, LiteSpeed servers)</td><td>From $2.95/mo</td><td><a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow">Visit GreenGeeks</a></td></tr>
+<tr><td><strong>HostAfrica</strong></td><td>SA web hosting (fastest for local visitors)</td><td>From R49/mo</td><td><a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">Visit HostAfrica</a></td></tr>
+<tr><td><strong>GreenGeeks</strong></td><td>Global hosting (6 locations, LiteSpeed servers)</td><td>From $2.95/mo</td><td><a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">Visit GreenGeeks</a></td></tr>
 <tr><td><strong>RankMath</strong></td><td>SEO optimisation for WordPress</td><td>Free</td><td>rankmath.com</td></tr>
 <tr><td><strong>MailerLite</strong></td><td>Email list building and automation</td><td>Free (up to 500)</td><td>mailerlite.com</td></tr>
 <tr><td><strong>Google Search Console</strong></td><td>Track Google rankings and traffic</td><td>Free</td><td>search.google.com/search-console</td></tr>
 <tr><td><strong>Canva</strong></td><td>Pinterest pins, social media graphics</td><td>Free / Pro R259/mo</td><td>canva.com</td></tr>
 <tr><td><strong>ChatGPT</strong></td><td>Blog post drafts, keyword ideas, content planning</td><td>Free / $20/mo</td><td>chat.openai.com</td></tr>
-<tr><td><strong>Logitech C920</strong></td><td>1080p webcam for YouTube videos</td><td>~R1,200</td><td><a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow">View on Amazon</a></td></tr>
+<tr><td><strong>Logitech C920</strong></td><td>1080p webcam for YouTube videos</td><td>~R1,200</td><td><a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow noopener" target="_blank">View on Amazon</a></td></tr>
 </tbody>
 </table>
 
@@ -349,9 +316,9 @@ tags:
 <p>But you have to start somewhere. Here's what to do in the next 24 hours:</p>
 
 <ol>
-<li><strong>If you don't have a blog yet:</strong> Start here → <a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money in 2026</a>. Use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow">HostAfrica</a> for SA hosting (R49/month, pay by EFT) or <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow">GreenGeeks</a> for global hosting ($2.95/month).</li>
+<li><strong>If you don't have a blog yet:</strong> Start here → <a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money in 2026</a>. Use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">HostAfrica</a> for SA hosting (R49/month, pay by EFT) or <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks</a> for global hosting ($2.95/month).</li>
 <li><strong>If you have a blog:</strong> Sign up for Google Search Console today. Find out which posts are getting impressions and optimise them first.</li>
-<li><strong>If you're ready to monetise:</strong> Join the <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow">GreenGeeks affiliate program</a> — $65 per sale, global audience, 30-day cookie window.</li>
+<li><strong>If you're ready to monetise:</strong> Join the <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks affiliate program</a> — $65 per sale, global audience, 30-day cookie window.</li>
 </ol>
 
 <p>The road to digital marketing success is not complicated. It's just longer than most people expect. Pick your 2 channels. Do the work. Don't stop.</p>
@@ -371,23 +338,4 @@ tags:
 <hr>
   <p><em>Disclosure: Kapya Market participates in the Amazon Associates Program, the HostAfrica Affiliate Program, and the GreenGeeks Affiliate Program. As an affiliate, I earn commissions from qualifying purchases at no extra cost to you. I only recommend tools I personally use and have tested.</em></p>
 
-<!-- ════════════════════════════════════════════════════════════════
-     END OF BLOGGER CONTENT
-     ════════════════════════════════════════════════════════════════
 
-     SUGGESTED BLOGGER SETTINGS:
-     ───────────────────────────
-     Post Title:   Digital Marketing 101: Beginner's Roadmap for 2026
-     Post URL:     digital-marketing-101-beginners-roadmap-2026
-     Labels:       Digital Marketing, Affiliate Marketing 2026, Blogging,
-                   Make Money Online 2026, Kapya Market Guides,
-                   Online Business, SEO 2026, Beginner Affiliate Marketing,
-                   South Africa, Passive Income
-     Description:  Learn digital marketing from scratch in 2026. This
-                   beginner's roadmap covers SEO, content marketing, social
-                   media, email, and affiliate marketing — with a free
-                   30-day action plan.
-     ════════════════════════════════════════════════════════════════ -->
-
-</body>
-</html>

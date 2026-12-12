@@ -1,14 +1,23 @@
 <meta charset="utf-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-{{- if hugo.IsProduction | or (eq site.Params.env "production") | and (ne .Params.robotsNoIndex true) }}
+{{- $noindex := or .Params.robotsNoIndex (eq .Layout "search") (eq .Kind "taxonomy") (eq .Kind "term") (eq .Kind "section") }}
+{{- if and (or hugo.IsProduction (eq site.Params.env "production")) (not $noindex) }}
 <meta name="robots" content="index, follow">
+{{- else if $noindex }}
+<meta name="robots" content="noindex, follow">
 {{- else }}
 <meta name="robots" content="noindex, nofollow">
 {{- end }}
 
+{{- $paginator := false }}
+{{- if .IsHome }}
+{{- $homePages := where site.RegularPages "Type" "in" site.Params.mainSections }}
+{{- $homePages = where $homePages "Params.hiddenInHomeList" "!=" "true" }}
+{{- $paginator = .Paginate $homePages }}
+{{- end }}
 {{- /* Title */}}
-<title>{{ if .IsHome }}Kapya Market | Affiliate Marketing &amp; Online Business Guides for South Africa{{ with .Paginator }}{{ if gt .PageNumber 1 }} - Page {{ .PageNumber }}{{ end }}{{ end }}{{ else }}{{ if .Title }}{{ .Title }} | {{ end }}{{ site.Title }}{{ end }}</title>
+<title>{{ if .IsHome }}Kapya Market | Affiliate Marketing &amp; Online Business Guides for South Africa{{ if and $paginator (gt $paginator.PageNumber 1) }} - Page {{ $paginator.PageNumber }}{{ end }}{{ else }}{{ if .Title }}{{ .Title }} | {{ end }}{{ site.Title }}{{ end }}</title>
 
 {{- /* Meta */}}
 {{- if .IsHome }}
@@ -22,7 +31,7 @@
     {{- .Summary | default (printf "%s - %s" .Title  site.Title) }}{{- else }}
     {{- with site.Params.description }}{{ . }}{{- end }}{{- end }}{{- end -}}">
 <meta name="author" content="{{ (partial "author.html" . ) }}">
-<link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else -}} {{ .Permalink }} {{- end }}">
+<link rel="canonical" href="{{ if .Params.canonicalURL -}} {{ trim .Params.canonicalURL " " }} {{- else if and .IsHome $paginator (gt $paginator.PageNumber 1) -}} {{ $paginator.URL | absURL }} {{- else -}} {{ .Permalink }} {{- end }}">
 {{- if site.Params.analytics.google.SiteVerificationTag }}
 <meta name="google-site-verification" content="{{ site.Params.analytics.google.SiteVerificationTag }}">
 {{- end }}

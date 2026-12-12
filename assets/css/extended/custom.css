@@ -174,3 +174,20 @@ body {
   .first-entry { padding: 32px 18px; }
   .first-entry .entry-header h1 { font-size: 27px; }
 }
+
+/* Affiliate disclosure shown near the top of monetised posts */
+.affiliate-disclosure {
+  background: #fff8e1;
+  border: 1px solid #ffe082;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 0.92rem;
+  margin: 18px 0;
+}
+.dark .affiliate-disclosure { background: #3a3212; border-color: #6b5d1f; }
+
+/* Related guides (internal linking) */
+.related-guides { margin-top: 28px; }
+.related-guides h2 { font-size: 20px; margin-bottom: 8px; }
+.related-guides ul { padding-left: 20px; }
+.related-guides li { margin: 6px 0; }

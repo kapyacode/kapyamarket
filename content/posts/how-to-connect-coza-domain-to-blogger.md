@@ -20,7 +20,7 @@ If Blogger does not show them after you paste, use the upload method instead.
 ===== PASTE EVERYTHING BELOW THIS LINE INTO BLOGGER'S HTML VIEW ===== -->
 
 
-<p style="text-align: center;"><img alt="How to connect a .co.za domain to Blogger, step-by-step guide for beginners" height="630" src="/images/blog/db2bc43b8218.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" /></p>
+<p style="text-align: center;"><img alt="How to connect a .co.za domain to Blogger, step-by-step guide for beginners" height="630" src="/images/blog/db2bc43b8218.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" loading="lazy" decoding="async" /></p>
 
 <p>Blogger is free, but a yourname.blogspot.com address looks amateur and is hard to remember. A .co.za domain fixes that. Connecting the two takes about 15 minutes of work, plus some waiting time while the settings spread across the internet.</p>
 
@@ -38,7 +38,7 @@ If Blogger does not show them after you paste, use the upload method instead.
 <h2>How it works in plain language</h2>
 <p>Your domain is like a street address. DNS records are the directions that tell the internet where that address leads, and your registrar stores them. You will add a few records that say: "When someone types my domain, send them to Blogger."</p>
 
-<p style="text-align: center;"><img alt="Diagram showing how a visitor reaches a Blogger blog through the registrar's DNS records" height="520" src="/images/blog/279d2389a171.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" /></p>
+<p style="text-align: center;"><img alt="Diagram showing how a visitor reaches a Blogger blog through the registrar's DNS records" height="520" src="/images/blog/279d2389a171.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" loading="lazy" decoding="async" /></p>
 
 <h2>Step 1: Tell Blogger your domain</h2>
 <ol>
@@ -89,7 +89,7 @@ If Blogger does not show them after you paste, use the upload method instead.
 </ul>
 <p>If your root domain already has other A records, delete them first so they don't conflict.</p>
 
-<p style="text-align: center;"><img alt="List of the two CNAME records and four A records to add at your domain registrar for Blogger" height="720" src="/images/blog/8b6cae9e59b7.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" /></p>
+<p style="text-align: center;"><img alt="List of the two CNAME records and four A records to add at your domain registrar for Blogger" height="720" src="/images/blog/8b6cae9e59b7.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" loading="lazy" decoding="async" /></p>
 
 <h2>Step 4: Wait, then save again in Blogger</h2>
 <p>DNS changes are not instant. Wait at least an hour, then go back to Blogger and save your custom domain again. If you still get an error, wait longer and retry. It can take up to 24 hours.</p>
@@ -126,7 +126,7 @@ If Blogger does not show them after you paste, use the upload method instead.
   <li>Turn on the redirect and HTTPS settings</li>
 </ol>
 
-<p style="text-align: center;"><img alt="Five steps to connect a custom domain to Blogger: tell Blogger, add CNAME records, add A records, wait, turn on redirect and HTTPS" height="700" src="/images/blog/7eefe7318914.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" /></p>
+<p style="text-align: center;"><img alt="Five steps to connect a custom domain to Blogger: tell Blogger, add CNAME records, add A records, wait, turn on redirect and HTTPS" height="700" src="/images/blog/7eefe7318914.png" style="border-radius: 8px; height: auto; max-width: 100%;" width="1200" loading="lazy" decoding="async" /></p>
 
 <h2>Read next</h2>
 <ul>

@@ -16,7 +16,7 @@ cover:
 
 <p>This guide shows how to register a .co.za domain with HostAfrica, what it costs in rands, and what happens at renewal time, which is where many beginners get caught out.</p>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="How to register a .co.za domain in South Africa from R49 a year" src="/images/blog/bc29d5ae181a.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="How to register a .co.za domain in South Africa from R49 a year" src="/images/blog/bc29d5ae181a.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">A .co.za domain registers from R49 and renews at R109 a year.</figcaption>
 </figure>
 
@@ -24,7 +24,7 @@ cover:
 
 <p>HostAfrica is accredited by ZACR, the body that manages .za domains, and by ICANN, which covers global domains such as .com. Here are the prices for the most popular extensions, all per year.</p>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="HostAfrica domain prices: .co.za R49, .org.za R99, .africa R139, .com R269 to register" src="/images/blog/78db88b07fe8.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="HostAfrica domain prices: .co.za R49, .org.za R99, .africa R139, .com R269 to register" src="/images/blog/78db88b07fe8.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Registration price first, renewal price second.</figcaption>
 </figure>
 <div style="overflow-x: auto;">
@@ -47,7 +47,7 @@ cover:
 
 <h2>How to register your domain in three steps</h2>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Register a domain in three steps: search, choose an extension, complete registration" src="/images/blog/29d20d38b2b3.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Register a domain in three steps: search, choose an extension, complete registration" src="/images/blog/29d20d38b2b3.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">The same process works for .co.za, .com and .africa.</figcaption>
 </figure>
 

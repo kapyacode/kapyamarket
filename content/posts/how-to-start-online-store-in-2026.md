@@ -15,10 +15,10 @@ cover:
 <p>You do not need to know how to code to start an online store in 2026. <strong>Shopify</strong> handles the hosting, the checkout and the security, so you can focus on your products. This guide walks you through the setup step by step, with the South African details that most Shopify guides leave out, like how to take payments and what the plans really cost in rands.</p>
 
 <div style="margin: 28px 0px; text-align: center;">
-  <a href="https://www.shopify.pxf.io/5420480-link" rel="nofollow sponsored noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start your free Shopify trial</a>
+  <a href="https://www.shopify.pxf.io/5420480-link" rel="sponsored nofollow noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start your free Shopify trial</a>
 </div>
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="How to start an online store in 2026 with Shopify, a beginner guide for South Africans" src="/images/blog/6f545df7cfdd.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="How to start an online store in 2026 with Shopify, a beginner guide for South Africans" src="/images/blog/6f545df7cfdd.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">A beginner-friendly guide to launching a Shopify store from South Africa.</figcaption>
 </figure>
 <h2>Why beginners choose Shopify</h2>
@@ -43,7 +43,7 @@ cover:
 <h2>Shopify pricing in 2026</h2>
 
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Shopify plan prices in US dollars: Starter $5, Basic $39, Grow $105 and Advanced $399 per month" src="/images/blog/f57452abc3de.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Shopify plan prices in US dollars: Starter $5, Basic $39, Grow $105 and Advanced $399 per month" src="/images/blog/f57452abc3de.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Prices checked in November 2026. Always confirm on Shopify before you subscribe.</figcaption>
 </figure>
 <div style="overflow-x: auto;">
@@ -63,12 +63,12 @@ cover:
 <p><strong>Which plan should you pick?</strong> Most beginners who want a full online store start on Basic. Starter is for selling on social media and messaging rather than running a full store. Move up only when your sales justify it.</p>
 
 <div style="margin: 28px 0px; text-align: center;">
-  <a href="https://www.shopify.pxf.io/5420480-link" rel="nofollow sponsored noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Claim the Shopify trial</a>
+  <a href="https://www.shopify.pxf.io/5420480-link" rel="sponsored nofollow noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Claim the Shopify trial</a>
 </div>
 <h2>How to start your Shopify store, step by step</h2>
 
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Launch your Shopify store in 6 steps: sign up, theme, products, payments, shipping, launch" src="/images/blog/ce98d49642bd.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Launch your Shopify store in 6 steps: sign up, theme, products, payments, shipping, launch" src="/images/blog/ce98d49642bd.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">The whole process at a glance.</figcaption>
 </figure>
 <h3>Step 1: Sign up and name your store</h3>
@@ -123,7 +123,7 @@ cover:
 <h3>Step 4: Connect a South African payment gateway</h3>
 
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Shopify Payments is not available in South Africa, so use a local payment gateway such as PayFast, Peach Payments, Ozow or Netcash" src="/images/blog/2ce13368051f.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Shopify Payments is not available in South Africa, so use a local payment gateway such as PayFast, Peach Payments, Ozow or Netcash" src="/images/blog/2ce13368051f.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Third-party gateways add an extra Shopify transaction fee: 2% on Basic, 1% on Grow and 0.6% on Advanced.</figcaption>
 </figure>
 <p>This is the step where many South African beginners get stuck, because the tutorials they watch assume Shopify Payments is available. It is not available in South Africa, so you pick a local provider instead. The ones most often used with Shopify here are:</p>
@@ -159,12 +159,12 @@ cover:
 </ol>
 
 <div style="margin: 28px 0px; text-align: center;">
-  <a href="https://www.shopify.pxf.io/5420480-link" rel="nofollow sponsored noopener" style="background: rgb(18, 38, 58); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start building your store</a>
+  <a href="https://www.shopify.pxf.io/5420480-link" rel="sponsored nofollow noopener" style="background: rgb(18, 38, 58); border-radius: 30px; color: white; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start building your store</a>
 </div>
 <h2>How to get your first visitors</h2>
 
 <figure style="margin: 24px 0px; text-align: center;">
-  <img alt="Five free ways to get visitors to your Shopify store: TikTok, Instagram Reels, YouTube Shorts, blog posts and Facebook groups" src="/images/blog/b983e31631b7.png" style="border-radius: 8px; height: auto; max-width: 100%;" />
+  <img alt="Five free ways to get visitors to your Shopify store: TikTok, Instagram Reels, YouTube Shorts, blog posts and Facebook groups" src="/images/blog/b983e31631b7.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Pick one or two channels and stay consistent.</figcaption>
 </figure>
 <p>A new store has no visitors, so plan your marketing before launch day. These free channels work well for beginners:</p>
@@ -236,7 +236,7 @@ cover:
 <p>Shopify gives beginners everything they need to open an online store without technical skills. Just go in with clear eyes: plan for a local payment gateway, budget in US dollars, and give your marketing as much attention as your products. The trial lets you try it before you commit much.</p>
 
 <div style="margin: 28px 0px; text-align: center;">
-  <a href="https://www.shopify.pxf.io/5420480-link" rel="nofollow sponsored noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start your free Shopify trial</a>
+  <a href="https://www.shopify.pxf.io/5420480-link" rel="sponsored nofollow noopener" style="background: rgb(242, 177, 52); border-radius: 30px; color: #12263a; display: inline-block; font-weight: bold; padding: 14px 28px; text-decoration: none;" target="_blank">Start your free Shopify trial</a>
 </div>
 <p>Prices and offers were checked in November 2026 and can change at any time. Confirm the details on Shopify before you subscribe.</p>;<p></p>
 

@@ -22,10 +22,10 @@ cover:
 
 <hr />
 
-<h1>Load Shedding Side Hustle: How to Make Money Online During Eskom Outages in 2026</h1>
+<h2>Load Shedding Side Hustle: How to Make Money Online During Eskom Outages in 2026</h2>
 
 <a href="/images/blog/9e06fc8944db.jpg">
-  <img alt="working from home during load shedding South Africa" src="/images/blog/b17592f26348.jpg" />
+  <img alt="working from home during load shedding South Africa" src="/images/blog/b17592f26348.jpg" loading="lazy" decoding="async" />
 </a>
 
 <p>Eskom cut my power at 10am on a Tuesday. Stage 4. 4 hours.</p>
@@ -41,7 +41,7 @@ cover:
 <h2>What You Need First: The R0–R500 Setup</h2>
 
 <a href="/images/blog/93a129d54676.jpg">
-  <img alt="phone hotspot laptop setup for load shedding South Africa" src="/images/blog/93a8e2e8f7e1.jpg" />
+  <img alt="phone hotspot laptop setup for load shedding South Africa" src="/images/blog/93a8e2e8f7e1.jpg" loading="lazy" decoding="async" />
 </a>
 
 <p>You don't need a generator. You need 3 things:</p>
@@ -88,7 +88,7 @@ That's it. You can do everything on a phone if you have no laptop. Write posts i
 <h3>2. Answer Quora Questions — Free Traffic With Your Phone</h3>
 
 <a href="/images/blog/6c46120c054b.jpg">
-  <img alt="make money on phone during power outage South Africa" src="/images/blog/26bb961287d8.jpg" />
+  <img alt="make money on phone during power outage South Africa" src="/images/blog/26bb961287d8.jpg" loading="lazy" decoding="async" />
 </a>
 
 <p>This is how I got 140 visitors from one answer — sitting in the dark with a phone.</p>
@@ -122,7 +122,7 @@ That's it. You can do everything on a phone if you have no laptop. Write posts i
 <p><strong>Equipment I use:</strong></p>
 
 <ul>
-  <li><a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow" target="_blank">Logitech C920 Webcam</a> — for desk recordings when power is on. 1080p, autofocus, dual mics built in.</li>
+  <li><a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow noopener" target="_blank">Logitech C920 Webcam</a> — for desk recordings when power is on. 1080p, autofocus, dual mics built in.</li>
   <li>Phone camera — for load shedding recordings. Sit near a window. Free light.</li>
 </ul>
 
@@ -134,11 +134,11 @@ That's it. You can do everything on a phone if you have no laptop. Write posts i
 
 <p>Here's what I recommend setting up so you earn commissions even during outages:</p>
 
-<p><strong>For South African readers:</strong> <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow" target="_blank">HostAfrica</a> — R49/month hosting. Fastest for SA visitors. Pays affiliates in ZAR. This is what I use for SA-focused sites.</p>
+<p><strong>For South African readers:</strong> <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">HostAfrica</a> — R49/month hosting. Fastest for SA visitors. Pays affiliates in ZAR. This is what I use for SA-focused sites.</p>
 
-<p><strong>For global readers (USA, UK, AU):</strong> <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" target="_blank">GreenGeeks</a> — $2.95/month. 300% green energy. $65 per sale. My main global affiliate.</p>
+<p><strong>For global readers (USA, UK, AU):</strong> <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks</a> — $2.95/month. 300% green energy. $65 per sale. My main global affiliate.</p>
 
-<p><strong>For product reviews:</strong> <a href="https://affiliate-program.amazon.com/" rel="nofollow" target="_blank">Amazon Associates</a> — earn 1–10% on anything someone buys within 24 hours of clicking your link. I use it for gear like the <a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow" target="_blank">Logitech C920</a>, ring lights, and power banks.</p>
+<p><strong>For product reviews:</strong> <a href="https://affiliate-program.amazon.com/" rel="nofollow" target="_blank">Amazon Associates</a> — earn 1–10% on anything someone buys within 24 hours of clicking your link. I use it for gear like the <a href="https://amzn.to/3P6IXPy" rel="sponsored nofollow noopener" target="_blank">Logitech C920</a>, ring lights, and power banks.</p>
 
 <p>Once these links are live on your blog, they earn while Eskom does whatever it wants.</p>
 
@@ -186,13 +186,13 @@ That's it. You can do everything on a phone if you have no laptop. Write posts i
 <h2>Your Next Step</h2>
 
 <a href="/images/blog/72a8c58b6d93.jpg">
-  <img alt="earn affiliate income online South Africa 2026" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy-VUrKTvYahhkvYAaa6zNhp_GvxuM8_ZRhHMswcvjdQOA4GPQWkqKBu9bAKV4e0nrXqIWVGOdQsmi07JS_J-2UDYWlZeqoODVFtcSYTvagEQIHCMaiL3g1LsGKvEQiknpuOA1fwkYTflqNpmnU8JiA3y5IPUOxl2Z1dDuGYblBqcvk218JhGLtWNUB0DiV/w213-h320-rw/pexels-karola-g-5717759.jpg" />
+  <img alt="earn affiliate income online South Africa 2026" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy-VUrKTvYahhkvYAaa6zNhp_GvxuM8_ZRhHMswcvjdQOA4GPQWkqKBu9bAKV4e0nrXqIWVGOdQsmi07JS_J-2UDYWlZeqoODVFtcSYTvagEQIHCMaiL3g1LsGKvEQiknpuOA1fwkYTflqNpmnU8JiA3y5IPUOxl2Z1dDuGYblBqcvk218JhGLtWNUB0DiV/w213-h320-rw/pexels-karola-g-5717759.jpg" loading="lazy" decoding="async" />
 </a>
 
 <ol>
-  <li><strong>If you don't have a blog yet:</strong> Start here â†’ <a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money 2026</a>. Use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow" target="_blank">HostAfrica</a> for SA hosting — R49/month, pay by EFT.</li>
+  <li><strong>If you don't have a blog yet:</strong> Start here â†’ <a href="https://www.kapyamarket.co.za/2026/05/how-to-start-blog-make-money-2026/">How to Start a Blog and Make Money 2026</a>. Use <a href="https://my.hostafrica.com/aff.php?aff=3166" rel="sponsored nofollow noopener" target="_blank">HostAfrica</a> for SA hosting — R49/month, pay by EFT.</li>
   <li><strong>If you have a blog:</strong> Write one load-shedding post this week. Topic: "Best [product you own] for load shedding South Africa." Add your Amazon or Takealot affiliate link.</li>
-  <li><strong>If you want to earn from hosting referrals:</strong> Sign up for the <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow" target="_blank">GreenGeeks affiliate program</a> — $65 per sale, no cap.</li>
+  <li><strong>If you want to earn from hosting referrals:</strong> Sign up for the <a href="https://www.greengeeks.com/track/kapyamarket" rel="sponsored nofollow noopener" target="_blank">GreenGeeks affiliate program</a> — $65 per sale, no cap.</li>
 </ol>
 
 <p>The next load shedding slot is coming. You can watch the candle burn, or you can write the post that pays you next month.</p>

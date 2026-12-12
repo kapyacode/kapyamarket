@@ -1,0 +1,52 @@
+{{- with .cxt}}
+{{- if (and .Params.cover.image (not $.isHidden)) }}
+<figure class="entry-cover">
+    {{- $isFirst := $.IsFirst | default false }}
+    {{- $loading := cond (or $.IsSingle $isFirst) "eager" "lazy" }}
+    {{- $fetchPriority := cond (or $.IsSingle $isFirst) "high" "auto" }}
+    {{- $addLink := (and site.Params.cover.linkFullImages $.IsSingle) }}
+    {{- $alt := (.Params.cover.alt | default .Params.cover.caption | default .Title | plainify) }}
+    {{- $imagePath := strings.TrimPrefix "/" .Params.cover.image }}
+    {{- $cover := (.Resources.ByType "image").GetMatch (printf "*%s*" $imagePath) }}
+    {{- if not $cover }}
+        {{- $cover = resources.Get $imagePath }}
+    {{- end }}
+    {{- $imgdl := .Params.cover.image | absURL }}
+    {{- if $cover }}{{ $imgdl = $cover.Permalink }}{{ end }}
+
+    {{- if $addLink }}
+        <a href="{{ $imgdl }}" target="_blank" rel="noopener noreferrer">
+    {{- end }}
+
+    {{- if $cover }}
+        {{- if eq $cover.MediaType.SubType "gif" }}
+            <img loading="{{ $loading }}" fetchpriority="{{ $fetchPriority }}" decoding="async"
+                 src="{{ $cover.RelPermalink }}" width="{{ $cover.Width }}" height="{{ $cover.Height }}"
+                 alt="{{ $alt }}">
+        {{- else }}
+            {{- $sizes := slice 360 480 720 1080 }}
+            {{- $src := ($cover.Resize "720x webp q80").RelPermalink }}
+            <img loading="{{ $loading }}" fetchpriority="{{ $fetchPriority }}" decoding="async"
+                 srcset='{{- range $size := $sizes }}{{ if ge $cover.Width $size }}{{ ($cover.Resize (printf "%dx webp q80" $size)).RelPermalink }} {{ $size }}w,{{ end }}{{ end }}'
+                 src="{{ $src }}"
+                 sizes="(max-width: 768px) 100vw, 720px"
+                 width="{{ $cover.Width }}" height="{{ $cover.Height }}"
+                 alt="{{ $alt }}">
+        {{- end }}
+    {{- else }}
+        <img loading="{{ $loading }}" fetchpriority="{{ $fetchPriority }}" decoding="async"
+             src="{{ $imgdl }}" alt="{{ $alt }}">
+    {{- end }}
+
+    {{- if $addLink }}
+        </a>
+    {{- end }}
+
+    {{- if $.IsSingle }}
+        {{ with .Params.cover.caption }}
+            <figcaption>{{ . | markdownify }}</figcaption>
+        {{- end }}
+    {{- end }}
+</figure>
+{{- end }}
+{{- end }}
