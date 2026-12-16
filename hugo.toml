@@ -1,3 +1,4 @@
+timeout = "10m"
 locale = "en-ZA"
 baseURL = "https://www.kapyamarket.co.za/"
 title = "Kapya Market"
