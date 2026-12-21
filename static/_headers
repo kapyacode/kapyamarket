@@ -1,3 +1,4 @@
+@"
 /*
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-Content-Type-Options: nosniff
@@ -10,3 +11,4 @@
 
 /images/*
   Cache-Control: public, max-age=2592000
+"@ | Set-Content -Path static\_headers -Encoding ascii
