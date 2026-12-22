@@ -35,7 +35,7 @@ cover:
 <h2>Three things South Africans need to know first</h2>
 
 <ol>
-  <li><strong>Shopify Payments is not available in South Africa.</strong> You need a third-party payment gateway, covered in Step 5.</li>
+  <li><strong>Shopify Payments is not available in South Africa.</strong> You need a third-party payment gateway, covered in Step 4.</li>
   <li><strong>Plan prices are listed in US dollars.</strong> Convert them at the current rate, and check whether your bank adds foreign-currency fees to the monthly charge.</li>
   <li><strong>Third-party gateways add an extra Shopify fee</strong> on every sale, on top of what the gateway charges you.</li>
 </ol>
@@ -46,6 +46,7 @@ cover:
   <img alt="Shopify plan prices in US dollars: Starter $5, Basic $39, Grow $105 and Advanced $399 per month" src="/images/blog/f57452abc3de.png" style="border-radius: 8px; height: auto; max-width: 100%;" loading="lazy" decoding="async" />
   <figcaption style="color: #607080; font-size: 90%;">Prices checked in November 2026. Always confirm on Shopify before you subscribe.</figcaption>
 </figure>
+<p class="table-scroll-hint">Swipe left to see the rest of the table.</p>
 <div style="overflow-x: auto;">
 <table style="border-collapse: collapse; min-width: 480px; width: 100%;">
 <thead><tr style="background: rgb(18, 38, 58); color: white;"><th style="padding: 10px; text-align: left;">Plan</th><th style="padding: 10px; text-align: left;">Monthly price</th><th style="padding: 10px; text-align: left;">If billed yearly</th><th style="padding: 10px; text-align: left;">Best for</th></tr></thead>
@@ -82,6 +83,7 @@ cover:
 <h3>Step 2: Pick a free theme</h3>
 <p>Shopify has a collection of free themes. You do not need to pay for a premium one at the start, and you can change themes later without losing your products.</p>
 
+<p class="table-scroll-hint">Swipe left to see the rest of the table.</p>
 <div style="overflow-x: auto;">
 <table style="border-collapse: collapse; min-width: 480px; width: 100%;">
 <thead><tr style="background: rgb(18, 38, 58); color: white;"><th style="padding: 10px; text-align: left;">Theme</th><th style="padding: 10px; text-align: left;">Good for</th><th style="padding: 10px; text-align: left;">Style</th></tr></thead>
@@ -178,6 +180,7 @@ cover:
 
 <h2>Shopify or WooCommerce?</h2>
 
+<p class="table-scroll-hint">Swipe left to see the rest of the table.</p>
 <div style="overflow-x: auto;">
 <table style="border-collapse: collapse; min-width: 480px; width: 100%;">
 <thead><tr style="background: rgb(18, 38, 58); color: white;"><th style="padding: 10px; text-align: left;"></th><th style="padding: 10px; text-align: left;">Shopify</th><th style="padding: 10px; text-align: left;">WooCommerce</th></tr></thead>

@@ -4,6 +4,7 @@ date: 2026-11-06T13:01:38Z
 slug: "how-to-connect-coza-domain-to-blogger"
 url: "/2026/11/how-to-connect-coza-domain-to-blogger/"
 description: "Learn how to point your .co.za domain to Blogger using CNAME and A records. Simple steps for beginners, plus fixes for common errors."
+summary: "Learn how to connect your .co.za domain to Blogger using CNAME and A records, and troubleshoot common problems."
 cover:
   image: "/images/blog/db2bc43b8218.png"
   alt: "How to Connect a .co.za Domain to Blogger (Step by Step)"

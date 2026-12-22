@@ -106,8 +106,8 @@ body {
 .post-entry .entry-cover { margin: 0; }
 .post-entry .entry-cover img {
   width: 100%;
-  height: 190px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   border-radius: 10px;
   display: block;
 }
@@ -121,7 +121,7 @@ body {
     align-items: start;
   }
   .post-entry .entry-cover { grid-column: 1; grid-row: 1 / span 3; }
-  .post-entry .entry-cover img { height: 150px; }
+  .post-entry .entry-cover img { height: auto; }
   .post-entry .entry-header  { grid-column: 2; grid-row: 1; }
   .post-entry .entry-content { grid-column: 2; grid-row: 2; }
   .post-entry .entry-footer  { grid-column: 2; grid-row: 3; align-self: end; }
@@ -191,3 +191,9 @@ body {
 .related-guides h2 { font-size: 20px; margin-bottom: 8px; }
 .related-guides ul { padding-left: 20px; }
 .related-guides li { margin: 6px 0; }
+
+/* Help readers discover horizontal scrolling in wide tables. */
+.table-scroll-hint { display: none; }
+@media (max-width: 600px) {
+  .post-content .table-scroll-hint { display: block; font-size: 0.875rem; color: var(--secondary); margin-bottom: 8px; }
+}
